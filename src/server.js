@@ -5,7 +5,7 @@ const PORT = 5000;
 
 const connectDB = async () => {
   try {
-    await mongoose.connect("mongodb+srv://nooneproject4:admin123@cluster0.kbhsefn.mongodb.net/invoiceDb")
+    await mongoose.connect("")
     console.log(" MongoDB Connected");
     
   } catch (error) {
